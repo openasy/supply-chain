@@ -173,6 +173,22 @@
     "waitingForTheFirstImage": "Warten auf das erste Image"
   },
   "settingsPage": {
+    "account": {
+      "title": "Konto",
+      "description": "Ihr Profil, Passwort, die Zwei-Faktor-Anmeldung und wo Sie angemeldet sind."
+    },
+    "members": {
+      "title": "Mitglieder",
+      "description": "Wer sich mit welcher Rolle anmelden kann. Betrachter sehen alles. Außerdem gilt: Bearbeiter fügen Ausnahmen hinzu; Admins ändern die Richtlinie und löschen Images und verwalten Mitglieder und Tokens."
+    },
+    "signin": {
+      "title": "Anmeldung",
+      "description": "Identitätsanbieter, mit denen man sich anmelden kann, etwa OpenAsy Identity, Keycloak oder Microsoft Entra ID, und welche ihrer Gruppen welche Rolle geben."
+    },
+    "tokens": {
+      "title": "API-Tokens",
+      "description": "Für Skripte und andere Produkte. Jedes Token hat eine Rolle und ein Ablaufdatum; das Geheimnis wird einmal angezeigt."
+    },
     "adminsOnly": "Nur für Admins",
     "askAnAdminOfThis": "Bitten Sie einen Admin dieses Supply Chain um Zugriff.",
     "signOut": "Abmelden"
